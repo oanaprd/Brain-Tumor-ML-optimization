@@ -1,0 +1,154 @@
+ep00 val_acc=0.4512
+ep01 val_acc=0.8740
+ep02 val_acc=0.8496
+ep03 val_acc=0.8415
+ep04 val_acc=0.8171
+ep05 val_acc=0.9126
+ep06 val_acc=0.9004
+ep07 val_acc=0.8720
+ep08 val_acc=0.9024
+ep09 val_acc=0.9248
+ep10 val_acc=0.9329
+ep11 val_acc=0.9106
+ep12 val_acc=0.9248
+ep13 val_acc=0.9451
+ep14 val_acc=0.8963
+ep15 val_acc=0.9207
+ep16 val_acc=0.9370
+ep17 val_acc=0.9248
+ep18 val_acc=0.9329
+ep19 val_acc=0.9492
+ep20 val_acc=0.9207
+ep21 val_acc=0.9289
+ep22 val_acc=0.9350
+ep23 val_acc=0.9289
+ep24 val_acc=0.9390
+ep25 val_acc=0.9309
+ep26 val_acc=0.9675
+ep27 val_acc=0.9350
+ep28 val_acc=0.9370
+ep29 val_acc=0.9492
+ep30 val_acc=0.9593
+ep31 val_acc=0.9533
+ep32 val_acc=0.9431
+ep33 val_acc=0.9553
+ep34 val_acc=0.9573
+ep35 val_acc=0.9573
+ep36 val_acc=0.9593
+ep37 val_acc=0.9512
+ep38 val_acc=0.9553
+ep39 val_acc=0.9512
+42 {'acc': np.float64(0.967479674796748), 'sensitivity': np.float64(0.9414414414414415), 'specificity': np.float64(0.9888888888888889), 'precision': np.float64(0.9858490566037735), 'f1': 0.9631336405529954, 'auc': 0.9894561227894562, 'seed': 42}
+ep00 val_acc=0.4878
+ep01 val_acc=0.8659
+ep02 val_acc=0.8394
+ep03 val_acc=0.8150
+ep04 val_acc=0.8963
+ep05 val_acc=0.7947
+ep06 val_acc=0.8780
+ep07 val_acc=0.8638
+ep08 val_acc=0.9024
+ep09 val_acc=0.8394
+ep10 val_acc=0.9187
+ep11 val_acc=0.8476
+ep12 val_acc=0.8943
+ep13 val_acc=0.9329
+ep14 val_acc=0.9411
+ep15 val_acc=0.9390
+ep16 val_acc=0.9309
+ep17 val_acc=0.8618
+ep18 val_acc=0.9451
+ep19 val_acc=0.9512
+ep20 val_acc=0.9411
+ep21 val_acc=0.9309
+ep22 val_acc=0.9289
+ep23 val_acc=0.9492
+ep24 val_acc=0.9309
+ep25 val_acc=0.9512
+ep26 val_acc=0.9573
+ep27 val_acc=0.9593
+ep28 val_acc=0.9289
+ep29 val_acc=0.9654
+ep30 val_acc=0.9573
+ep31 val_acc=0.9634
+ep32 val_acc=0.9614
+ep33 val_acc=0.9654
+ep34 val_acc=0.9614
+ep35 val_acc=0.9634
+ep36 val_acc=0.9654
+ep37 val_acc=0.9573
+ep38 val_acc=0.9593
+ep39 val_acc=0.9614
+43 {'acc': np.float64(0.9654471544715447), 'sensitivity': np.float64(0.9369369369369369), 'specificity': np.float64(0.9888888888888889), 'precision': np.float64(0.985781990521327), 'f1': 0.9607390300230947, 'auc': 0.9904237570904237, 'seed': 43}
+ep00 val_acc=0.4512
+ep01 val_acc=0.8780
+ep02 val_acc=0.8780
+ep03 val_acc=0.8394
+ep04 val_acc=0.8557
+ep05 val_acc=0.8679
+ep06 val_acc=0.8841
+ep07 val_acc=0.8455
+ep08 val_acc=0.9146
+ep09 val_acc=0.8435
+ep10 val_acc=0.8537
+ep11 val_acc=0.9309
+ep12 val_acc=0.8354
+ep13 val_acc=0.9451
+ep14 val_acc=0.9411
+ep15 val_acc=0.9187
+ep16 val_acc=0.9146
+ep17 val_acc=0.9533
+ep18 val_acc=0.9492
+ep19 val_acc=0.9472
+ep20 val_acc=0.9045
+ep21 val_acc=0.9512
+ep22 val_acc=0.9492
+ep23 val_acc=0.9472
+ep24 val_acc=0.9654
+ep25 val_acc=0.9512
+ep26 val_acc=0.9573
+ep27 val_acc=0.9533
+ep28 val_acc=0.9390
+ep29 val_acc=0.9695
+ep30 val_acc=0.9675
+ep31 val_acc=0.9329
+ep32 val_acc=0.9654
+ep33 val_acc=0.9654
+ep34 val_acc=0.9695
+ep35 val_acc=0.9654
+ep36 val_acc=0.9654
+ep37 val_acc=0.9654
+ep38 val_acc=0.9634
+ep39 val_acc=0.9654
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/oana/thesis/src/run_smallcnn.py", line 33, in <module>
+    torch.onnx.export(m, x, "models/smallcnn_fp32.onnx", opset_version=13,
+  File "/home/oana/venvs/thesis/lib/python3.10/site-packages/torch/onnx/__init__.py", line 289, in export
+    from torch.onnx._internal.exporter import _compat
+  File "/home/oana/venvs/thesis/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_compat.py", line 16, in <module>
+    from torch.onnx._internal.exporter import (
+  File "/home/oana/venvs/thesis/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_core.py", line 19, in <module>
+    import onnxscript
+ModuleNotFoundError: No module named 'onnxscript'
+44 {'acc': np.float64(0.9695121951219512), 'sensitivity': np.float64(0.9504504504504504), 'specificity': np.float64(0.9851851851851852), 'precision': np.float64(0.9813953488372092), 'f1': 0.965675057208238, 'auc': 0.989673006339673, 'seed': 44}
+acc             0.9675
+sensitivity     0.9429
+specificity     0.9877
+precision       0.9843
+f1              0.9632
+auc             0.9899
+seed           43.0000
+dtype: float64
+acc            0.0020
+sensitivity    0.0069
+specificity    0.0021
+precision      0.0026
+f1             0.0025
+auc            0.0005
+seed           1.0000
+dtype: float64
+MACs=7.62M params=171.1k latency=0.39 ms

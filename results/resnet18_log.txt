@@ -1,0 +1,87 @@
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /home/oana/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]  3%|▎         | 1.50M/44.7M [00:00<00:02, 15.5MB/s] 22%|██▏       | 10.0M/44.7M [00:00<00:00, 50.3MB/s] 57%|█████▋    | 25.4M/44.7M [00:00<00:00, 96.3MB/s] 80%|████████  | 35.9M/44.7M [00:00<00:00, 101MB/s] 100%|██████████| 44.7M/44.7M [00:00<00:00, 92.1MB/s]
+ep00 val_acc=0.9126
+ep01 val_acc=0.9045
+ep02 val_acc=0.9289
+ep03 val_acc=0.9593
+ep04 val_acc=0.9451
+ep05 val_acc=0.9593
+ep06 val_acc=0.9492
+ep07 val_acc=0.9654
+ep08 val_acc=0.9553
+ep09 val_acc=0.9736
+ep10 val_acc=0.9715
+ep11 val_acc=0.9695
+ep12 val_acc=0.9634
+ep13 val_acc=0.9695
+ep14 val_acc=0.9695
+ep15 val_acc=0.9715
+ep16 val_acc=0.9715
+ep17 val_acc=0.9675
+ep18 val_acc=0.9675
+ep19 val_acc=0.9695
+42 {'acc': np.float64(0.9735772357723578), 'sensitivity': np.float64(0.963963963963964), 'specificity': np.float64(0.9814814814814815), 'precision': np.float64(0.9771689497716894), 'f1': 0.9705215419501134, 'auc': 0.9907407407407407, 'seed': 42}
+ep00 val_acc=0.9309
+ep01 val_acc=0.9512
+ep02 val_acc=0.9492
+ep03 val_acc=0.9472
+ep04 val_acc=0.9390
+ep05 val_acc=0.9654
+ep06 val_acc=0.9675
+ep07 val_acc=0.9553
+ep08 val_acc=0.9634
+ep09 val_acc=0.9756
+ep10 val_acc=0.9675
+ep11 val_acc=0.9675
+ep12 val_acc=0.9593
+ep13 val_acc=0.9654
+ep14 val_acc=0.9695
+ep15 val_acc=0.9756
+ep16 val_acc=0.9695
+ep17 val_acc=0.9736
+ep18 val_acc=0.9715
+ep19 val_acc=0.9736
+43 {'acc': np.float64(0.975609756097561), 'sensitivity': np.float64(0.963963963963964), 'specificity': np.float64(0.9851851851851852), 'precision': np.float64(0.981651376146789), 'f1': 0.9727272727272728, 'auc': 0.9933600266933601, 'seed': 43}
+ep00 val_acc=0.8618
+ep01 val_acc=0.9248
+ep02 val_acc=0.9451
+ep03 val_acc=0.9512
+ep04 val_acc=0.9329
+ep05 val_acc=0.9533
+ep06 val_acc=0.9715
+ep07 val_acc=0.9614
+ep08 val_acc=0.9654
+ep09 val_acc=0.9573
+ep10 val_acc=0.9593
+ep11 val_acc=0.9695
+ep12 val_acc=0.9695
+ep13 val_acc=0.9675
+ep14 val_acc=0.9817
+ep15 val_acc=0.9715
+ep16 val_acc=0.9756
+ep17 val_acc=0.9736
+ep18 val_acc=0.9736
+ep19 val_acc=0.9756
+44 {'acc': np.float64(0.9817073170731707), 'sensitivity': np.float64(0.963963963963964), 'specificity': np.float64(0.9962962962962963), 'precision': np.float64(0.9953488372093023), 'f1': 0.9794050343249427, 'auc': 0.9932098765432098, 'seed': 44}
+acc              0.9770
+sensitivity      0.9640
+specificity      0.9877
+precision        0.9847
+f1               0.9742
+auc              0.9924
+seed            43.0000
+macs_M         142.4379
+params_M        11.1713
+cpu_ms           7.8480
+dtype: float64
+acc            0.0042
+sensitivity    0.0000
+specificity    0.0077
+precision      0.0095
+f1             0.0046
+auc            0.0015
+seed           1.0000
+macs_M         0.0000
+params_M       0.0000
+cpu_ms         0.0000
+dtype: float64
