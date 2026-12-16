@@ -1,0 +1,26 @@
+Building dataflow accelerator from /home/oana/thesis/models/finn_w8a8.onnx
+Intermediate outputs will be generated in /home/oana/thesis/build
+Final outputs will be generated in /home/oana/thesis/build/w8a8_fps2000
+Build log is at /home/oana/thesis/build/w8a8_fps2000/build_dataflow.log
+======================================================================
+FINN Build Configuration Check Report
+======================================================================
+Timestamp: 2026-12-16T12:29:14.640584
+Vivado: 2026.2
+----------------------------------------------------------------------
+
+WARNINGS:
+  [!] standalone_thresholds: standalone_thresholds=False: MatMul+MultiThreshold patterns will be fused into MVAU with output activation, which cannot use RTL MVAU. In those cases HLS MVAU will be used instead
+      -> Set standalone_thresholds=True if you want to make sure to always get the RTL MVAU implementation
+
+INFO:
+  [i] vivado_stable: Vivado 2026.2 is used. Recommended versions are 2022.2 and 2024.2, other versions can be used but may have unexpected issues.
+
+SUMMARY: 0 errors, 1 warnings, 1 info
+======================================================================
+Configuration check report saved to: /home/oana/thesis/build/w8a8_fps2000/config_check_report.txt
+Running step: phase_prepare_model [1/4]
+Running step: phase_optimize_model [2/4]
+Running step: phase_convert_to_hardware [3/4]
+Running step: phase_optimize_hardware [4/4]
+Completed successfully

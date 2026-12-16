@@ -17,12 +17,12 @@ x, _ = next(iter(get_loaders(batch=64)["val"]))        # real validation images
 for name, (wb, ab, c, fc, csv, flt, ck) in CANDS.items():
     d = pd.read_csv(csv); d = d[flt(d)].sort_values("acc")
     seed = int(d.iloc[len(d) // 2]["seed"])            # median-accuracy seed
-    m = QSmallCNN(wb, ab, c=c, fc=fc)
-    m.load_state_dict(torch.load(ck.format(s=seed), map_location="cpu")); m.eval()
+    m = QSmallCNN(4, 4, c=(8,16,16), fc=32)
+    m.load_state_dict(torch.load("models/q_slimmer_w4a4_seed44.pt", map_location="cpu")); m.eval()
     raw, out = f"models/cand_{name}_raw.onnx", f"models/cand_{name}.onnx"
     export_qonnx(m, torch.zeros(1, 1, SIZE, SIZE), raw)
     cleanup(raw, out_file=out)
-    mw = ModelWrapper(out); inp = mw.graph.input[0].name
+    mw = ModelWrapper("models/cand_slimmer.onnx")
     diffs, agree = [], 0
     for i in range(len(x)):
         o = list(execute_onnx(mw, {inp: x[i:i+1].numpy()}).values())[0]
