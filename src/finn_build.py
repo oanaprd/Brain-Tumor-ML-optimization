@@ -7,9 +7,9 @@ standalone = len(sys.argv) > 3 and sys.argv[3] == "standalone"
 tag = f"{name}_fps{fps}" + ("_sa" if standalone else "")
 O = bc.DataflowOutputType
 cfg = bc.DataflowBuildConfig(
-    output_dir=f"/home/oana/thesis/build_full/{tag}",
+    output_dir=f"/home/oana/thesis/build_full_z2/{tag}",
     synth_clk_period_ns=10.0,
-    board="Pynq-Z1",
+    board="Pynq-Z2",
     shell_flow_type=bc.ShellFlowType.VIVADO_ZYNQ,
     folding_config_file="/home/oana/thesis/fold_fcsmall_2000.json",
     standalone_thresholds=standalone,
