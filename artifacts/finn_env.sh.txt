@@ -1,0 +1,9 @@
+source $HOME/AMD/2026.2/Vivado/settings64.sh
+source $HOME/AMD/2026.2/Vitis/settings64.sh
+export FINN_XILINX_PATH=$HOME/AMD/2026.2/
+export FINN_XILINX_VERSION=2026.2
+export XILINXD_LICENSE_FILE=$HOME/.Xilinx/Xilinx.lic
+export FINN_ROOT=$HOME/finn
+export FINN_BUILD_DIR=$HOME/finn_build
+export VITIS_PATH=$HOME/AMD/2026.2/Vitis
+export LD_LIBRARY_PATH=/home/oana/AMD/2026.2/Vivado/lib/lnx64.o:$LD_LIBRARY_PATH

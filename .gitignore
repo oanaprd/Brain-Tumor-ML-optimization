@@ -2,3 +2,13 @@ data/
 __pycache__/
 models/resnet18_*.pt
 build/
+Xilinx.lic.bak
+build_full*/
+build/
+build/
+build_full/
+build_full_z2/
+Xilinx.lic*
+*.logq
+verify_in.npy
+verify_out.npy
