@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<RptDoc cmdline="report_utilization -hierarchical -hierarchical_depth 4 -file synth_report.xml -format xml" designname="top_wrapper" designstate="Physopt postRoute" partname="xc7z020clg400-1" speedfile="-1" title="Utilization Design Information" version="1">
+
+  <section class="" title="Utilization by Hierarchy">
+    <table class="" style="2" title="" useFootnoteNumbers="0">
+      <footnote text="Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining"/>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tableheader class="" contents="Instance" halign="3" width="-1"/>
+        <tableheader class="" contents="Module" halign="3" width="-1"/>
+        <tableheader class="" contents="Total LUTs" halign="3" width="-1"/>
+        <tableheader class="" contents="Logic LUTs" halign="3" width="-1"/>
+        <tableheader class="" contents="LUTRAMs" halign="3" width="-1"/>
+        <tableheader class="" contents="SRLs" halign="3" width="-1"/>
+        <tableheader class="" contents="FFs" halign="3" width="-1"/>
+        <tableheader class="" contents="RAMB36" halign="3" width="-1"/>
+        <tableheader class="" contents="RAMB18" halign="3" width="-1"/>
+        <tableheader class="" contents="DSP Blocks" halign="3" width="-1"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="top_wrapper" halign="1" type="string"/>
+        <tablecell class="" contents="(top)" halign="4" type="string"/>
+        <tablecell class="" contents="20296" halign="4" type="string"/>
+        <tablecell class="" contents="18332" halign="4" type="string"/>
+        <tablecell class="" contents="1133" halign="4" type="string"/>
+        <tablecell class="" contents="831" halign="4" type="string"/>
+        <tablecell class="" contents="22349" halign="4" type="string"/>
+        <tablecell class="" contents="21" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="  top_i" halign="1" type="string"/>
+        <tablecell class="" contents="top" halign="4" type="string"/>
+        <tablecell class="" contents="20296" halign="4" type="string"/>
+        <tablecell class="" contents="18332" halign="4" type="string"/>
+        <tablecell class="" contents="1133" halign="4" type="string"/>
+        <tablecell class="" contents="831" halign="4" type="string"/>
+        <tablecell class="" contents="22349" halign="4" type="string"/>
+        <tablecell class="" contents="21" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="    smartconnect_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="3629" halign="4" type="string"/>
+        <tablecell class="" contents="3013" halign="4" type="string"/>
+        <tablecell class="" contents="578" halign="4" type="string"/>
+        <tablecell class="" contents="38" halign="4" type="string"/>
+        <tablecell class="" contents="4283" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      inst" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_bd_acc6" halign="4" type="string"/>
+        <tablecell class="" contents="3629" halign="4" type="string"/>
+        <tablecell class="" contents="3013" halign="4" type="string"/>
+        <tablecell class="" contents="578" halign="4" type="string"/>
+        <tablecell class="" contents="38" halign="4" type="string"/>
+        <tablecell class="" contents="4283" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        m00_exit_pipeline" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_m00_exit_pipeline_imp_1755AO3" halign="4" type="string"/>
+        <tablecell class="" contents="595" halign="4" type="string"/>
+        <tablecell class="" contents="584" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="11" halign="4" type="string"/>
+        <tablecell class="" contents="928" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        m00_nodes" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_m00_nodes_imp_1KEITF3" halign="4" type="string"/>
+        <tablecell class="" contents="615" halign="4" type="string"/>
+        <tablecell class="" contents="417" halign="4" type="string"/>
+        <tablecell class="" contents="196" halign="4" type="string"/>
+        <tablecell class="" contents="2" halign="4" type="string"/>
+        <tablecell class="" contents="595" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        s00_entry_pipeline" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_s00_entry_pipeline_imp_6R12KG" halign="4" type="string"/>
+        <tablecell class="" contents="631" halign="4" type="string"/>
+        <tablecell class="" contents="619" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="12" halign="4" type="string"/>
+        <tablecell class="" contents="740" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        s00_nodes" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_s00_nodes_imp_3V4TWA" halign="4" type="string"/>
+        <tablecell class="" contents="571" halign="4" type="string"/>
+        <tablecell class="" contents="359" halign="4" type="string"/>
+        <tablecell class="" contents="212" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="531" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        s01_entry_pipeline" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_s01_entry_pipeline_imp_10E29W4" halign="4" type="string"/>
+        <tablecell class="" contents="576" halign="4" type="string"/>
+        <tablecell class="" contents="564" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="12" halign="4" type="string"/>
+        <tablecell class="" contents="719" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        s01_nodes" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_s01_nodes_imp_1477AY4" halign="4" type="string"/>
+        <tablecell class="" contents="528" halign="4" type="string"/>
+        <tablecell class="" contents="358" halign="4" type="string"/>
+        <tablecell class="" contents="170" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="467" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        switchboards" halign="1" type="string"/>
+        <tablecell class="" contents="top_smartconnect_0_0_switchboards_imp_SBVKUM" halign="4" type="string"/>
+        <tablecell class="" contents="110" halign="4" type="string"/>
+        <tablecell class="" contents="110" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="273" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="    StreamingDataflowPartition_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0" halign="4" type="string"/>
+        <tablecell class="" contents="13966" halign="4" type="string"/>
+        <tablecell class="" contents="12891" halign="4" type="string"/>
+        <tablecell class="" contents="549" halign="4" type="string"/>
+        <tablecell class="" contents="526" halign="4" type="string"/>
+        <tablecell class="" contents="13656" halign="4" type="string"/>
+        <tablecell class="" contents="20" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      inst" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1" halign="4" type="string"/>
+        <tablecell class="" contents="13966" halign="4" type="string"/>
+        <tablecell class="" contents="12891" halign="4" type="string"/>
+        <tablecell class="" contents="549" halign="4" type="string"/>
+        <tablecell class="" contents="526" halign="4" type="string"/>
+        <tablecell class="" contents="13656" halign="4" type="string"/>
+        <tablecell class="" contents="20" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_Thresholding_rtl_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_Thresholding_rtl_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="187" halign="4" type="string"/>
+        <tablecell class="" contents="163" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="24" halign="4" type="string"/>
+        <tablecell class="" contents="575" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="2" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="160" halign="4" type="string"/>
+        <tablecell class="" contents="136" halign="4" type="string"/>
+        <tablecell class="" contents="24" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="160" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_1_0" halign="4" type="string"/>
+        <tablecell class="" contents="280" halign="4" type="string"/>
+        <tablecell class="" contents="184" halign="4" type="string"/>
+        <tablecell class="" contents="96" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="101" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_2" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_2_0" halign="4" type="string"/>
+        <tablecell class="" contents="235" halign="4" type="string"/>
+        <tablecell class="" contents="169" halign="4" type="string"/>
+        <tablecell class="" contents="66" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="102" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_3" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_3_0" halign="4" type="string"/>
+        <tablecell class="" contents="279" halign="4" type="string"/>
+        <tablecell class="" contents="195" halign="4" type="string"/>
+        <tablecell class="" contents="84" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="99" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_4" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_4_0" halign="4" type="string"/>
+        <tablecell class="" contents="200" halign="4" type="string"/>
+        <tablecell class="" contents="152" halign="4" type="string"/>
+        <tablecell class="" contents="48" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="97" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_5" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_5_0" halign="4" type="string"/>
+        <tablecell class="" contents="196" halign="4" type="string"/>
+        <tablecell class="" contents="160" halign="4" type="string"/>
+        <tablecell class="" contents="36" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="89" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ElementwiseAdd_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ElementwiseAdd_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="288" halign="4" type="string"/>
+        <tablecell class="" contents="288" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="439" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="2" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_ElementwiseMul_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_ElementwiseMul_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="294" halign="4" type="string"/>
+        <tablecell class="" contents="293" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+        <tablecell class="" contents="448" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="3" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_MVAU_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_MVAU_hls_0_imp_BWPU8W" halign="4" type="string"/>
+        <tablecell class="" contents="3701" halign="4" type="string"/>
+        <tablecell class="" contents="3435" halign="4" type="string"/>
+        <tablecell class="" contents="161" halign="4" type="string"/>
+        <tablecell class="" contents="105" halign="4" type="string"/>
+        <tablecell class="" contents="1807" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_MVAU_hls_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_MVAU_hls_1_imp_KIE98K" halign="4" type="string"/>
+        <tablecell class="" contents="3678" halign="4" type="string"/>
+        <tablecell class="" contents="3530" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="148" halign="4" type="string"/>
+        <tablecell class="" contents="2556" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_MVAU_hls_2" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_MVAU_hls_2_imp_1TQ8MQW" halign="4" type="string"/>
+        <tablecell class="" contents="1268" halign="4" type="string"/>
+        <tablecell class="" contents="1232" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="36" halign="4" type="string"/>
+        <tablecell class="" contents="1595" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_MVAU_hls_3" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_MVAU_hls_3_imp_13XA618" halign="4" type="string"/>
+        <tablecell class="" contents="1794" halign="4" type="string"/>
+        <tablecell class="" contents="1790" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="2712" halign="4" type="string"/>
+        <tablecell class="" contents="4" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_MVAU_rtl_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_MVAU_rtl_0_imp_1GLXATB" halign="4" type="string"/>
+        <tablecell class="" contents="71" halign="4" type="string"/>
+        <tablecell class="" contents="47" halign="4" type="string"/>
+        <tablecell class="" contents="12" halign="4" type="string"/>
+        <tablecell class="" contents="12" halign="4" type="string"/>
+        <tablecell class="" contents="135" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_Pool_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_Pool_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="68" halign="4" type="string"/>
+        <tablecell class="" contents="68" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="82" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_Pool_hls_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_Pool_hls_1_0" halign="4" type="string"/>
+        <tablecell class="" contents="53" halign="4" type="string"/>
+        <tablecell class="" contents="53" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="58" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_Pool_hls_2" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_Pool_hls_2_0" halign="4" type="string"/>
+        <tablecell class="" contents="52" halign="4" type="string"/>
+        <tablecell class="" contents="52" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="56" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="298" halign="4" type="string"/>
+        <tablecell class="" contents="298" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="911" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_1_0" halign="4" type="string"/>
+        <tablecell class="" contents="217" halign="4" type="string"/>
+        <tablecell class="" contents="217" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="534" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="41" halign="4" type="string"/>
+        <tablecell class="" contents="41" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="125" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_1" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_1_0" halign="4" type="string"/>
+        <tablecell class="" contents="22" halign="4" type="string"/>
+        <tablecell class="" contents="22" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="53" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingFIFO_rtl_17" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingFIFO_rtl_17_0" halign="4" type="string"/>
+        <tablecell class="" contents="60" halign="4" type="string"/>
+        <tablecell class="" contents="60" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="46" halign="4" type="string"/>
+        <tablecell class="" contents="2" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_1_StreamingFIFO_rtl_2" halign="1" type="string"/>
+        <tablecell class="" contents="top_StreamingDataflowPartition_1_0_StreamingDataflowPartition_1_StreamingDataflowPartition_1_StreamingFIFO_rtl_2_0" halign="4" type="string"/>
+        <tablecell class="" contents="58" halign="4" type="string"/>
+        <tablecell class="" contents="22" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="36" halign="4" type="string"/>
+        <tablecell class="" contents="210" halign="4" type="string"/>
+        <tablecell class="" contents="8" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="    axi_interconnect_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_axi_interconnect_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="505" halign="4" type="string"/>
+        <tablecell class="" contents="444" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="61" halign="4" type="string"/>
+        <tablecell class="" contents="631" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      s00_couplers" halign="1" type="string"/>
+        <tablecell class="" contents="s00_couplers_imp_1NKMOJO" halign="4" type="string"/>
+        <tablecell class="" contents="381" halign="4" type="string"/>
+        <tablecell class="" contents="320" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="61" halign="4" type="string"/>
+        <tablecell class="" contents="510" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        auto_pc" halign="1" type="string"/>
+        <tablecell class="" contents="top_axi_interconnect_0_imp_auto_pc_0" halign="4" type="string"/>
+        <tablecell class="" contents="381" halign="4" type="string"/>
+        <tablecell class="" contents="320" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="61" halign="4" type="string"/>
+        <tablecell class="" contents="510" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      xbar" halign="1" type="string"/>
+        <tablecell class="" contents="top_axi_interconnect_0_imp_xbar_0" halign="4" type="string"/>
+        <tablecell class="" contents="124" halign="4" type="string"/>
+        <tablecell class="" contents="124" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="121" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        inst" halign="1" type="string"/>
+        <tablecell class="" contents="top_axi_interconnect_0_imp_xbar_0_axi_crossbar_v2_1_41_axi_crossbar" halign="4" type="string"/>
+        <tablecell class="" contents="124" halign="4" type="string"/>
+        <tablecell class="" contents="124" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="121" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="    idma0" halign="1" type="string"/>
+        <tablecell class="" contents="top_idma0_0" halign="4" type="string"/>
+        <tablecell class="" contents="1014" halign="4" type="string"/>
+        <tablecell class="" contents="980" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="34" halign="4" type="string"/>
+        <tablecell class="" contents="1732" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      inst" halign="1" type="string"/>
+        <tablecell class="" contents="top_idma0_0_StreamingDataflowPartition_0" halign="4" type="string"/>
+        <tablecell class="" contents="1014" halign="4" type="string"/>
+        <tablecell class="" contents="980" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="34" halign="4" type="string"/>
+        <tablecell class="" contents="1732" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_0_IODMA_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_idma0_0_StreamingDataflowPartition_0_StreamingDataflowPartition_0_IODMA_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="1014" halign="4" type="string"/>
+        <tablecell class="" contents="980" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="34" halign="4" type="string"/>
+        <tablecell class="" contents="1732" halign="4" type="string"/>
+        <tablecell class="" contents="1" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="    odma0" halign="1" type="string"/>
+        <tablecell class="" contents="top_odma0_0" halign="4" type="string"/>
+        <tablecell class="" contents="1170" halign="4" type="string"/>
+        <tablecell class="" contents="993" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+        <tablecell class="" contents="171" halign="4" type="string"/>
+        <tablecell class="" contents="2014" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="      inst" halign="1" type="string"/>
+        <tablecell class="" contents="top_odma0_0_StreamingDataflowPartition_2" halign="4" type="string"/>
+        <tablecell class="" contents="1170" halign="4" type="string"/>
+        <tablecell class="" contents="993" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+        <tablecell class="" contents="171" halign="4" type="string"/>
+        <tablecell class="" contents="2014" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="        StreamingDataflowPartition_2_IODMA_hls_0" halign="1" type="string"/>
+        <tablecell class="" contents="top_odma0_0_StreamingDataflowPartition_2_StreamingDataflowPartition_2_IODMA_hls_0_0" halign="4" type="string"/>
+        <tablecell class="" contents="1170" halign="4" type="string"/>
+        <tablecell class="" contents="993" halign="4" type="string"/>
+        <tablecell class="" contents="6" halign="4" type="string"/>
+        <tablecell class="" contents="171" halign="4" type="string"/>
+        <tablecell class="" contents="2014" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+        <tablecell class="" contents="0" halign="4" type="string"/>
+      </tablerow>
+    </table>
+  </section>
+
+</RptDoc>

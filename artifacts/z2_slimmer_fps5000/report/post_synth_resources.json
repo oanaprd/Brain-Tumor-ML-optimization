@@ -1,0 +1,210 @@
+{
+  "(top)": {
+    "LUT": 20296,
+    "SRL": 831,
+    "FF": 22349,
+    "BRAM_36K": 21,
+    "BRAM_18K": 4,
+    "DSP": 6
+  },
+  "StreamingDataflowPartition_0_IODMA_hls_0": {
+    "LUT": 1014,
+    "SRL": 34,
+    "FF": 1732,
+    "BRAM_36K": 1,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_Thresholding_rtl_0": {
+    "LUT": 187,
+    "SRL": 24,
+    "FF": 575,
+    "BRAM_36K": 0,
+    "BRAM_18K": 2,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_0": {
+    "LUT": 160,
+    "SRL": 0,
+    "FF": 160,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingFIFO_rtl_2": {
+    "LUT": 58,
+    "SRL": 36,
+    "FF": 210,
+    "BRAM_36K": 8,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_0": {
+    "LUT": 41,
+    "SRL": 0,
+    "FF": 125,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_MVAU_hls_0": {
+    "LUT": 3701,
+    "SRL": 105,
+    "FF": 1807,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingDataWidthConverter_rtl_1": {
+    "LUT": 22,
+    "SRL": 0,
+    "FF": 53,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_1": {
+    "LUT": 280,
+    "SRL": 0,
+    "FF": 101,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_Pool_hls_0": {
+    "LUT": 68,
+    "SRL": 0,
+    "FF": 82,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_2": {
+    "LUT": 235,
+    "SRL": 0,
+    "FF": 102,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_0": {
+    "LUT": 298,
+    "SRL": 0,
+    "FF": 911,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_MVAU_hls_1": {
+    "LUT": 3678,
+    "SRL": 148,
+    "FF": 2556,
+    "BRAM_36K": 4,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_3": {
+    "LUT": 279,
+    "SRL": 0,
+    "FF": 99,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_Pool_hls_1": {
+    "LUT": 53,
+    "SRL": 0,
+    "FF": 58,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_4": {
+    "LUT": 200,
+    "SRL": 0,
+    "FF": 97,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingDataWidthConverter_hls_1": {
+    "LUT": 217,
+    "SRL": 0,
+    "FF": 534,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_StreamingFIFO_rtl_17": {
+    "LUT": 60,
+    "SRL": 0,
+    "FF": 46,
+    "BRAM_36K": 2,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_MVAU_hls_2": {
+    "LUT": 1268,
+    "SRL": 36,
+    "FF": 1595,
+    "BRAM_36K": 1,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_ConvolutionInputGenerator_rtl_5": {
+    "LUT": 196,
+    "SRL": 0,
+    "FF": 89,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_Pool_hls_2": {
+    "LUT": 52,
+    "SRL": 0,
+    "FF": 56,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_MVAU_hls_3": {
+    "LUT": 1794,
+    "SRL": 4,
+    "FF": 2712,
+    "BRAM_36K": 4,
+    "BRAM_18K": 0,
+    "DSP": 0
+  },
+  "StreamingDataflowPartition_1_MVAU_rtl_0": {
+    "LUT": 71,
+    "SRL": 12,
+    "FF": 135,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 1
+  },
+  "StreamingDataflowPartition_1_ElementwiseMul_hls_0": {
+    "LUT": 294,
+    "SRL": 1,
+    "FF": 448,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 3
+  },
+  "StreamingDataflowPartition_1_ElementwiseAdd_hls_0": {
+    "LUT": 288,
+    "SRL": 0,
+    "FF": 439,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 2
+  },
+  "StreamingDataflowPartition_2_IODMA_hls_0": {
+    "LUT": 1170,
+    "SRL": 171,
+    "FF": 2014,
+    "BRAM_36K": 0,
+    "BRAM_18K": 0,
+    "DSP": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "MVAU_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "864",
+    "LUT": "6429",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "Pool_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "45",
+    "LUT": "201",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "StreamingDataWidthConverter_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "614",
+    "LUT": "585",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_1": {
+    "BRAM_18K": "0",
+    "FF": "1226",
+    "LUT": "7221",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "Pool_hls_1": {
+    "BRAM_18K": "0",
+    "FF": "37",
+    "LUT": "180",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "StreamingDataWidthConverter_hls_1": {
+    "BRAM_18K": "0",
+    "FF": "397",
+    "LUT": "581",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_2": {
+    "BRAM_18K": "0",
+    "FF": "1375",
+    "LUT": "2103",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "Pool_hls_2": {
+    "BRAM_18K": "0",
+    "FF": "35",
+    "LUT": "170",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_3": {
+    "BRAM_18K": "0",
+    "FF": "2720",
+    "LUT": "3823",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "ElementwiseMul_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "577",
+    "LUT": "1085",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "3"
+  },
+  "ElementwiseAdd_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "436",
+    "LUT": "573",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "2"
+  }
+}

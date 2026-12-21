@@ -1,0 +1,82 @@
+{
+  "StreamingFIFO_rtl_0": {},
+  "Thresholding_rtl_0": {},
+  "StreamingFIFO_rtl_1": {},
+  "ConvolutionInputGenerator_rtl_0": {},
+  "StreamingFIFO_rtl_2": {},
+  "StreamingDataWidthConverter_rtl_0": {},
+  "StreamingFIFO_rtl_3": {},
+  "MVAU_hls_0": {
+    "op_mac_8bx8b": 276768,
+    "param_weight_8b": 72,
+    "param_threshold_18b": 8
+  },
+  "StreamingFIFO_rtl_4": {},
+  "StreamingDataWidthConverter_rtl_1": {},
+  "StreamingFIFO_rtl_5": {},
+  "ConvolutionInputGenerator_rtl_1": {},
+  "StreamingFIFO_rtl_6": {},
+  "Pool_hls_0": {},
+  "StreamingFIFO_rtl_7": {},
+  "StreamingDataWidthConverter_rtl_2": {},
+  "StreamingFIFO_rtl_8": {},
+  "ConvolutionInputGenerator_rtl_2": {},
+  "StreamingFIFO_rtl_9": {},
+  "StreamingDataWidthConverter_hls_0": {},
+  "StreamingFIFO_rtl_10": {},
+  "MVAU_hls_1": {
+    "op_mac_4bx4b": 968832,
+    "param_weight_4b": 1152,
+    "param_threshold_13b": 16
+  },
+  "StreamingFIFO_rtl_11": {},
+  "StreamingDataWidthConverter_rtl_3": {},
+  "StreamingFIFO_rtl_12": {},
+  "ConvolutionInputGenerator_rtl_3": {},
+  "StreamingFIFO_rtl_13": {},
+  "Pool_hls_1": {},
+  "StreamingFIFO_rtl_14": {},
+  "StreamingDataWidthConverter_rtl_4": {},
+  "StreamingFIFO_rtl_15": {},
+  "ConvolutionInputGenerator_rtl_4": {},
+  "StreamingFIFO_rtl_16": {},
+  "StreamingDataWidthConverter_hls_1": {},
+  "StreamingFIFO_rtl_17": {},
+  "MVAU_hls_2": {
+    "op_mac_4bx4b": 331776,
+    "param_weight_4b": 2304,
+    "param_threshold_13b": 16
+  },
+  "StreamingFIFO_rtl_18": {},
+  "StreamingDataWidthConverter_rtl_5": {},
+  "StreamingFIFO_rtl_19": {},
+  "ConvolutionInputGenerator_rtl_5": {},
+  "StreamingFIFO_rtl_20": {},
+  "Pool_hls_2": {},
+  "StreamingFIFO_rtl_21": {},
+  "MVAU_hls_3": {
+    "op_mac_4bx4b": 18432,
+    "param_weight_4b": 18432,
+    "param_threshold_15b": 32
+  },
+  "StreamingFIFO_rtl_22": {},
+  "MVAU_rtl_0": {
+    "op_mac_4bx8b": 64,
+    "param_weight_8b": 64
+  },
+  "StreamingFIFO_rtl_23": {},
+  "ElementwiseMul_hls_0": {},
+  "StreamingFIFO_rtl_24": {},
+  "ElementwiseAdd_hls_0": {},
+  "StreamingFIFO_rtl_25": {},
+  "total": {
+    "op_mac_8bx8b": 276768.0,
+    "param_weight_8b": 136.0,
+    "param_threshold_18b": 8.0,
+    "op_mac_4bx4b": 1319040.0,
+    "param_weight_4b": 21888.0,
+    "param_threshold_13b": 32.0,
+    "param_threshold_15b": 32.0,
+    "op_mac_4bx8b": 64.0
+  }
+}
